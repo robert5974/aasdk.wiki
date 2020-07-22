@@ -1,6 +1,6 @@
-# OpenDash -- Home
+# OpenDash -- AASDK
 
-Welcome to the OpenDash Wiki, the primary location for documentation.
+Welcome to the AASDK Wiki, the future location for documentation.
 
 ![ia home](https://github.com/robert5974/intelligent-auto/blob/master/docs/imgs/od_logo-color-green.png)
 
